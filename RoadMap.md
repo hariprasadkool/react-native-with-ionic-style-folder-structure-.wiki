@@ -1,4 +1,4 @@
-``` 
+
 ## Included
 - [x] [Icons](https://material.io/icons/)
 - [x] [UI ToolKit](https://shoutem.github.io/docs/ui-toolkit/components/typography)
