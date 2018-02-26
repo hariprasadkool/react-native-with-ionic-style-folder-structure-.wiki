@@ -1,9 +1,12 @@
 Welcome to the react-native-with-ionic-style-folder-structure- wiki!
 
-Overview
+**Overview**
+
 react-native-with-ionic-style-folder-structure
 
-Getting Started
+**Getting Started**
+
+***
 
 ```
 Inside App folder
