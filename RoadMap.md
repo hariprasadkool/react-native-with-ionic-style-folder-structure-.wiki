@@ -17,8 +17,8 @@
 - [ ] Something you's like to see? Submit an [issue](https://github.com/hariprasadkool/react-native-with-ionic-style-folder-structure-/issues) or a [pull request](https://github.com/hariprasadkool/react-native-with-ionic-style-folder-structure-/pulls)
 
 
-**Changelog**
-***
+## Changelog
+
 
 
 # Upcoming release Features
