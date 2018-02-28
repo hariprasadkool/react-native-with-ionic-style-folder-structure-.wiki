@@ -17,13 +17,13 @@
 - [ ] Something you's like to see? Submit an [issue](https://github.com/hariprasadkool/react-native-with-ionic-style-folder-structure-/issues) or a [pull request](https://github.com/hariprasadkool/react-native-with-ionic-style-folder-structure-/pulls)
 
 
-## Changelog
+# Changelog
 
 
 
-# Upcoming release Features
+## Upcoming release Features
 
-### 0.0.3
+##### 0.0.3
 
 - Planned release: March 2018
 - Adding additional UI components from @shoutem/ui 
@@ -32,9 +32,9 @@
 - Making code optimisation for performance
 - Include external Fonts for the developers usage
 
-# Released Features
+## Released Features
 
-### 0.0.2
+##### 0.0.2
 
 - Released: Feb 2018
 - Integration with the npm repository
@@ -43,7 +43,7 @@
 - Added the Footer section Page as reusable component
 
 
-### 0.0.1
+##### 0.0.1
 
 - Released: Feb 2018
 - Added the icon tools 
